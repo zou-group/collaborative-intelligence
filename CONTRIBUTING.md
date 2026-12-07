@@ -51,6 +51,8 @@ problem is visible from what the model can see, and a model that does the ideal 
 
 4. Describe in `notes.md` what the scenario tests and its known limits, and add the benchmark's canary string to the
    new files with `uv run python scripts/release/add_canary.py`.
+5. List the folder in [`benchmark/candidates.json`](benchmark/candidates.json), so that `uv run pytest` checks its
+   files and dry runs (and its provenance, when the source text is in `data/raw/`) like the released scenarios.
 
 New scenarios do not change the scored set of this release; they are considered for the next one.
 
